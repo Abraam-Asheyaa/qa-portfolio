@@ -12,6 +12,6 @@
 **Actual result:** Every product shows the same image.
 
 **Severity:** Medium, nothing is broken functionally, but the page content is wrong.
-**Priority:** High, in a store, the image is what tells products apart, so a customer cannot identify what they are buying.
+**Priority:** High, in a store the image is what tells products apart, so a customer cannot identify what they are buying.
 
 **Reference:** The same page with `standard_user` shows a different image for each product.
